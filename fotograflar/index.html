@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Çekilecek fotoğraflar</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Geist:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14201a);--ink:light-dark(#22261f,#eef2ea);--soft:light-dark(#555b50,#b9c3b5);--head:light-dark(#1d3b27,#dcebd9);--honey:light-dark(#f4ca69,#5c4615);--line:light-dark(#dcdcd4,#34443a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+section,header{padding:clamp(32px,6vw,64px) max(5vw,16px)}
+section>*,header>*{max-width:1080px;margin-inline:auto}
+h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1;color:var(--head);margin-block:0 14px;text-wrap:balance}
+h1{font-size:clamp(34px,7vw,52px)}h2{font-size:clamp(27px,5vw,36px)}h3{margin:14px 0 4px;font-size:18px}
+p{margin-block:0 12px}p.t{max-width:1080px}p.t span{display:block;max-width:62ch}
+.soft{color:var(--soft)}
+.honey{background:var(--honey)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px;margin-top:24px}
+.shots svg{display:block;width:100%;aspect-ratio:4/3;border-radius:14px;background:#efe3cd}
+.shots p{margin:0}
+ul{padding-left:20px;margin-block:0 12px}li{margin-block:7px;max-width:64ch}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px}
+</style></head><body>
+<header>
+<p><a href="../" style="color:inherit">Siteye dön</a></p>
+<h1>Çekilecek fotoğraflar</h1>
+<p class="t"><span>Sitede ürünlerin yerinde şimdilik çizimler duruyor. Çekeceğiniz fotoğraflar bu çizimlerin yerine geçecek.</span></p>
+</header>
+<section class="honey">
+<h2>Her ürün için 4 fotoğraf</h2>
+<p class="t"><span>Telefonla çekmeniz yeterli. Önce tek bir ürünü çekip gönderin; ışığa ve açıya birlikte bakalım, sonra diğerlerine geçin.</span></p>
+<div class="shots">
+<div><svg viewBox="0 0 240 180" role="img" aria-label="Kapalı kavanoz, önden"><path fill="#c9a26b" d="M0 132h240v48H0z"/><ellipse cx="132" cy="150" rx="52" ry="7" fill="#a37f4c"/><rect x="88" y="52" width="64" height="98" rx="12" fill="#c27a12"/><rect x="93" y="36" width="54" height="18" rx="4" fill="#2b2a24"/><path fill="#fffdf5" d="M88 80h64v40H88z"/><path stroke="#1d3b27" stroke-width="4" d="M100 93h40M106 106h28"/></svg><h3>Önden, kapalı</h3><p>Etiket okunsun. Sitede ilk görünen fotoğraf bu.</p></div>
+<div><svg viewBox="0 0 240 180" role="img" aria-label="Kâseye kaşıktan akan bal"><path fill="#c9a26b" d="M0 132h240v48H0z"/><path stroke="#8a8a84" stroke-width="7" stroke-linecap="round" d="M136 46l70-26"/><ellipse cx="122" cy="52" rx="23" ry="11" fill="#a3a39c" transform="rotate(-18 122 52)"/><path fill="#d98d1a" d="M111 54h12l-3 60h-6z"/><path fill="#fffdf5" d="M62 104h112c0 34-24 50-56 50s-56-16-56-50z"/><ellipse cx="118" cy="104" rx="56" ry="13" fill="#e9e2d0"/><ellipse cx="118" cy="105" rx="47" ry="9" fill="#d98d1a"/></svg><h3>Açık veya serviste</h3><p>Kaşıktan akan bal, kesilmiş peynir, kâsede erişte.</p></div>
+<div><svg viewBox="0 0 240 180" role="img" aria-label="Peynirin yakından dokusu"><path fill="#f3d271" d="M0 0h240v180H0z"/><path fill="#fbeeb9" d="M0 0h240v46L0 82z"/><g fill="#d9ab36"><ellipse cx="62" cy="122" rx="24" ry="18"/><ellipse cx="146" cy="104" rx="15" ry="11"/><ellipse cx="196" cy="146" rx="28" ry="20"/><ellipse cx="118" cy="158" rx="10" ry="7"/></g></svg><h3>Yakından</h3><p>Ürünün dokusu görünsün.</p></div>
+<div><svg viewBox="0 0 240 180" role="img" aria-label="Arka etiket"><path fill="#c27a12" d="M0 0h240v180H0z"/><rect x="42" y="18" width="156" height="144" rx="6" fill="#fffdf5"/><path stroke="#6b6b62" stroke-width="5" d="M58 40h90M58 58h124M58 74h110M58 90h118"/><path stroke="#22261f" stroke-width="5" d="M62 112v34M72 112v34M86 112v34M94 112v34M110 112v34M122 112v34M130 112v34"/></svg><h3>Arka etiket</h3><p>Sitede kullanılmayacak. Bilgileri doğru yazmak için gerekli.</p></div>
+</div>
+</section>
+<section class="two">
+<div><h2>Nasıl çekelim?</h2><ul>
+<li>Gündüz, pencere kenarında çekin. Lambayı ve flaşı kapatın.</li>
+<li>Bütün ürünlerde aynı zemini kullanın: ahşap bir tahta veya açık renk taş.</li>
+<li>Kavanozu ve telefonun merceğini silin.</li>
+<li>Biraz geriden, 2x yakınlaştırmayla çekin. Ürünün çevresinde boşluk kalsın.</li>
+<li>Filtre kullanmayın.</li></ul></div>
+<div><h2>Mağazadan 4 fotoğraf</h2><ul>
+<li>Dışarıdan, tabela görünecek şekilde</li>
+<li>Dolu raflar</li>
+<li>Sipariş paketleyen eller (yüz görünmesin)</li>
+<li>Birkaç ürünün birlikte durduğu geniş bir masa, bir yanı boş. Ana sayfanın büyük fotoğrafı bu olacak.</li></ul></div>
+</section>
+<section style="padding-top:0">
+<h2>Nasıl gönderelim?</h2>
+<p class="t"><span>Bal, pekmez, erişte ve reçel gibi soğukta saklanması gerekmeyen ürünlerle başlayın; ilk aşamada 8 ürün yeter. Fotoğrafları size bu siteyi gönderen kişiye WhatsApp'tan "Belge" olarak yollayın, böylece kalite düşmez.</span></p>
+<p class="t"><span>Her ürünün yanına adını, gramajını ve fiyatını yazın. Tezgâhta müşteriye nasıl anlatıyorsanız bir iki cümle de ekleyin.</span></p>
+</section>
+</body></html>
