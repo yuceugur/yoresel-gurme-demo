@@ -1,8 +1,8 @@
-:HL["/yoresel-gurme-demo/_next/static/chunks/0ewqltxpv-0yu.css","style"]
+:HL["/yoresel-gurme-demo/_next/static/chunks/3l2s91919lda7.css","style"]
 :HL["/yoresel-gurme-demo/_next/static/media/07cc5d121db97c53-s.p.3r11t8qn1bk6_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/yoresel-gurme-demo/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/yoresel-gurme-demo/_next/static/media/77814b00d5ca94a4-s.p.21jp631_3pja2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/yoresel-gurme-demo/_next/static/media/d5d24d76f75e2625-s.p.1sj2vuw194_rx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"products","h":68,"c":"$Q2"}]]
-0:{"b":"IrZMdzD8FNxNqg1vzqT1N","t":{"t":{"s":"","h":24,"c":"$Q1"}}}
+0:{"b":"l2-MHzKN0YWXFG5vopm9C","t":{"t":{"s":"","h":24,"c":"$Q1"}}}
