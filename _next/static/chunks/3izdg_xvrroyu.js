@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,59105,a=>{"use strict";var b=a.i(71645);a.s(["default",0,function(){return(0,b.useEffect)(()=>(document.body.classList.add("admin-page"),()=>document.body.classList.remove("admin-page")),[]),null}])}]);
