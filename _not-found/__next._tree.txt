@@ -1,4 +1,4 @@
-:HL["/yoresel-gurme-demo/_next/static/chunks/3l2s91919lda7.css","style"]
+:HL["/yoresel-gurme-demo/_next/static/chunks/2ezvovz11zhvp.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"l2-MHzKN0YWXFG5vopm9C","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"uxDxTDJpjvVgttWDg5r4b","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
