@@ -4,4 +4,4 @@
 :HL["/yoresel-gurme-demo/_next/static/media/77814b00d5ca94a4-s.p.21jp631_3pja2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/yoresel-gurme-demo/_next/static/media/d5d24d76f75e2625-s.p.1sj2vuw194_rx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"uxDxTDJpjvVgttWDg5r4b","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"txloyCBvpVqQe5DxcInj0","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

@@ -5,4 +5,4 @@
 :HL["/yoresel-gurme-demo/_next/static/media/d5d24d76f75e2625-s.p.1sj2vuw194_rx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"admin","h":64,"c":"$Q2"}]]
-0:{"b":"uxDxTDJpjvVgttWDg5r4b","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"txloyCBvpVqQe5DxcInj0","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

@@ -1,4 +1,4 @@
 :HL["/yoresel-gurme-demo/_next/static/chunks/2ezvovz11zhvp.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"uxDxTDJpjvVgttWDg5r4b","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"txloyCBvpVqQe5DxcInj0","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
